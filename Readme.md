@@ -2,10 +2,9 @@
  
 ### Healthcare Appointment No-Show Risk Prediction System
  
-**[🔗 Live Demo](https://healthcare-x4of.onrender.com/)**
+**[Live Demo](https://healthcare-x4of.onrender.com/)**
  
 ![HealthPredict Home page](Home.png)
-![HealthPredict Section ](prediciton.png)
  
 HealthPredict is a machine learning web application that estimates how likely a patient is to miss a scheduled healthcare appointment. The interface opens with a scrolling heart animation that leads to the prediction form.
  
